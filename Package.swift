@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Stage/IDVModuleStage/4.0.2212/IDVModuleStage-4.0.2212.zip",
-            checksum: "f85c610e9c6cdb173311d1f8e948916ec49ad8cdd14807f48e5777a2a2da1ccc"
+            url: "https://pods.regulaforensics.com/Stage/IDVModuleStage/4.0.2213/IDVModuleStage-4.0.2213.zip",
+            checksum: "026f580ce0dbaf017eef26a3aeb672d42b2440955bc8f0fbb0e939b4e7d905b3"
         ),
     ]
 )
