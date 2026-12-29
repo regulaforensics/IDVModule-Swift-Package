@@ -2,7 +2,7 @@
 import PackageDescription
 
 let packageName = "IDVModule"
-let binaryTargetName = "IDVModuleStage"
+let binaryTargetName = "IDVModuleNightly"
 
 let package = Package(
     name: packageName,
@@ -18,8 +18,8 @@ let package = Package(
     targets: [
         .binaryTarget(
             name: binaryTargetName,
-            url: "https://pods.regulaforensics.com/Stage/IDVModuleStage/4.0.2231/IDVModuleStage-4.0.2231.zip",
-            checksum: "d16c2e7752226a0d8d36399cd94003528d12f2b25fd3e352f0d4a84df1604d43"
+            url: "https://pods.regulaforensics.com/Nightly/IDVModuleNightly/4.0.2232/IDVModuleNightly-4.0.2232.zip",
+            checksum: "85da01be8dc23e5d07694f95e6b226eabb2b0095607f9dac84815a99f8c3b133"
         ),
     ]
 )
